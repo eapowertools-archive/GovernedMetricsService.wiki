@@ -1,14 +1,14 @@
 ## [TOP](./)
 * Installation
     * [Governed Metrics Service Prerequisites](./prereqs)
-    * [Installing GMS](./install.md)
+    * [Installing GMS](./install)
 * Configuration
-    * [The GMA (Governed Metrics Application)](./app.md)
-    * [QMC Configuration](./qmc.md)
+    * [The GMA (Governed Metrics Application)](./app)
+    * [QMC Configuration](./qmc)
 * User Guide
-    * [Testing the GMS](./interface.md)
-    * [GMS Example](./validation.md)
-* [API](./gmsapi.md)
+    * [Testing the GMS](./interface)
+    * [GMS Example](./validation)
+* [API](./gmsapi)
 * Troubleshooting
     * [General Troubleshooting](./troubleshoot)
     * [Update services.conf](./Update-services.conf-file-for-EAPowerTools-after-Qlik-Sense-Service-Dispatcher-update)
