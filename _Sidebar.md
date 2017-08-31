@@ -1,7 +1,7 @@
 ## [TOP](./)
 * Installation
     * [Governed Metrics Service Prerequisites](./prereqs)
-    * [Installing GMS](,/install.md)
+    * [Installing GMS](./install.md)
 * Configuration
     * [The GMA (Governed Metrics Application)](./app.md)
     * [QMC Configuration](./qmc.md)
