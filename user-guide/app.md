@@ -20,7 +20,7 @@ Source data for the Metrics Library portion of the GMA may be loaded from any da
 ## General Configuration
 
 <a name="import"></a>
-###Import the Governed Metrics Application
+### Import the Governed Metrics Application
 
 The Governed Metrics Application is part of the GMS installation.  From the installation directory, navigate to the gma folder and observe the Governed Metrics App.qvf file.
 
@@ -58,7 +58,7 @@ To import the GMA app to a Qlik Sense server:
 Loading data to the Metrics Library is the same as loading data into a standard Qlik Sense app.  There are some guidelines to follow depending on the data source metrics metadata will be loaded from.  In general, metrics metadata will be loaded from a centralized location like a database, MS Excel, or CSV file.  In the 2.0.0 release of GMS, a new method of loading data using the Qlik REST Connector makes it possible to load metrics metadata from the master library items of other apps in a Qlik Sense site.
 
 <a name="dataConn"></a>
-###Update the GMA Data Connection
+### Update the GMA Data Connection
 
 After importing the GMA application, it may be necessary to update the lib references in the script to point to the appropriate data connection.  Follow these steps to update data connections in an app.
 
@@ -85,7 +85,7 @@ After importing the GMA application, it may be necessary to update the lib refer
 <br><br>
 
 <a name="fieldDefs"></a>
-###Field Definitions and Structure
+### Field Definitions and Structure
 
 The Governed Metrics Service relies on specific field names to distribute metrics.  While the source data field names do not have to match, the field names Qlik Sense will use need to be the following:
 
@@ -137,7 +137,7 @@ The Governed Metrics Service relies on specific field names to distribute metric
 * __MetricColor__ - **(REQUIRED)** **Available in Qlik Sense 3.2 and higher**, the MetricColor is applicable only to measure master items.  A hex color code value (e.g. #ffffff) may be supplied in this field to set a color for a measure.  If no hex value is supplied, no color will be set.  _The field must be present, but does not require any data_.
 
 <a name="sample"></a>
-###Sample Source Data Table
+### Sample Source Data Table
 
 Below is an example of the resulting table of information expected to be loaded from the data source.
 
@@ -150,7 +150,7 @@ Below is an example of the resulting table of information expected to be loaded 
 |  | sales_5 | Sales | Measure | SumCalc | A fake calculation | sum(1) | some person | fake;metric | N | #46c646
 
 <a name="standard"></a>
-##Loading Data from a Folder or Database Data Connection
+## Loading Data from a Folder or Database Data Connection
 
 Here is an example of a load statement for loading metrics from an MS Excel file.
 
@@ -177,7 +177,7 @@ MetricsLibrary:
 While all the fields are important and required, the UID field is most critical because it is the field used to identify existing metrics deployed to applications through GMS, and the value of this field will be used to generate the engine object id of new dimensions and measures added by GMS.  It may be necessary to alter this template script to identify the source field names, but it is mandatory that the destination field names reflect the values described in the **[field definitions](app.md#fieldDefs)** section on this page.
 
 <a name="MDI"></a>
-##Loading Data using the MDI REST Endpoint
+## Loading Data using the MDI REST Endpoint
 
 Beginning in GMS 2.0.0, a REST endpoint is available to reach into other Qlik Sense applications and extract the master library dimension and measure definitions.  The definitions are formatted and loaded into the Metrics Library as if they were stored in the central data store for metrics metadata.  The advantages of this capability are reuse of existing metrics stored in apps and a way to categorize master items by using an app as the storage container for definitions.  This capability is useful when no central metrics data source exists.
 
@@ -189,7 +189,7 @@ Beginning in GMS 2.0.0, a REST endpoint is available to reach into other Qlik Se
 To access the MDI REST endpoint, use the Qlik REST Connector and follow the directions below to configure a connection and identify a MasterLibrarySource application.
 
 <a name="mdicreate"></a>
-###Creating the MDI REST Connection in the Data Load Editor
+### Creating the MDI REST Connection in the Data Load Editor
 
 1. Click on New Connection and choose Qlik REST Connector.
 ![1](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/mdi/1.png)
