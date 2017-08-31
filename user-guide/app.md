@@ -142,7 +142,7 @@ The Governed Metrics Service relies on specific field names to distribute metric
 Below is an example of the resulting table of information expected to be loaded from the data source.
 
 | ID | UID | MetricSubject | MetricType | MetricName | MetricDescription | MetricFormula | MetricOwner | MetricTags | MetricGrouping | MetricColor |
-| ------------- | ------------- | ---------- | ---------- | ----------------- | -------------- | ----------- | ---------- | ---------- | ---------- | | ---------- |
+| ------------- | ------------- | ---------- | ---------- | ----------------- | -------------- | ----------- | ---------- | ---------- | ---------- | ---------- |
 | 1 | EDSMNFH8F | Customer Service | Measure | % Resolved in SLA | Percentage of Tickets handled within SLA | Sum({< [Call Ctr Days to Resolve] = {'0', '1', '2', '3', '4', '5', '6'} > } [Call Ctr Call #])/sum([Call Ctr Call #]) | Linda Lee | Key KPI;Call | N |
 | 2 | P29OSdkE | Sales | Dimension | Country | Customer Country | Customer Country | Chad Johnson | Customer | N |
 | 3 | L2SDNCHDJEL4ritdsR | Finance | Measure | Costs | Cost Amount | sum([Sales Costs]) | Gordon Wyse | Cost | N |
