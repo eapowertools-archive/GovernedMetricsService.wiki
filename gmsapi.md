@@ -1,58 +1,72 @@
-<h1>Governed Metrics Service (GMS) REST API Reference</h1>
+# Governed Metrics Service (GMS) REST API
 
 The following endpoints are available for use with the Governed Metrics Service.  All endpoints are prefaced with masterlib.
 
 To test and explore the API, you can use the free tool [Postman](https://www.getpostman.com/)
+
 You can import a collection and environment from the folder where Governed Metrics Service is installed.
+
 The default location is: %Program Files%\Qlik\Sense\EAPowerTools\GovernedMetricsService\postman
+
 To learn more about Postman collections look [here](https://www.getpostman.com/docs/collections)
+
 To learn more about Postman environment look [here](http://blog.getpostman.com/2014/02/20/using-variables-inside-postman-and-collection-runner/)
 
+---
 
-#Paths
+## GET /
+
+Returns the hypercube definition for the data to be returned to the Governed Metrics Service for population in master libraries across apps.
+
+### Response
+
+* Status: 200
+
+Returns the json definition of the hypercube used to populate master library items.
 
 ---
-##/
-> Returns the hypercube definition for the data to be returned to the Governed Metrics Service for population in master libraries across apps.
->###GET
->>####Request
-    https://senseHostname:gmsPort/masterlib/
->>####Response
->> Returns the json definition of the hypercube used to populate master library items.
+
+## GET /testpage
+
+Navigates to the test page used for running the Governed Metrics Service in push button fashion.
+
+### Response
+
+* Status: 200
+
+Rendered testpage.
 
 ---
-##/testpage
-> Navigates to the test page used for running the Governed Metrics Service in push button fashion.
->###GET
->>####Request
-    https://senseHostname:gmsPort/masterlib/testpage
->>####Response
->> Rendered testpage.
+
+## GET /getdocid
+
+Returns the GUID ID for the metrics library app name designated in the `config.js` file.
+
+### Response
+
+* Status: 200
+
+The guid for the metrics library app.
 
 ---
-##/getdocid
-> Returns the GUID ID for the metrics library app name designated in the `config.js` file.
->###GET
->>####Request
-    https://senseHostname:gmsPort/masterlib/getdocid
->>####Response
->> The example below shows a guid for the metrics library app.  This value may be different on your server.
->>####
-    "4c5abffb-a2d5-4a26-a192-ac6de41746a5"
 
->###POST
->>####Request
-    https://senseHostname:gmsPort/masterlib/getdocid
->>####Headers
-    Content-Type: application/json
->>####Body
-    {
-        "appname":"Operations Monitor"
-    }
->>####Response
->> The example below shows a guid for the application name specified in the body of the POST request.
->>####
-    "48b436aa-64d4-4c6f-9bb9-bd4d64692ce8"
+### POST /getdocid
+
+Returns the guid for the application name supplied.
+
+* Content-Type: application/json
+
+### Body
+
+```
+{
+    "appname":"Operations Monitor"
+}
+```
+### Response
+
+Returns the guid for the application name supplied.
+
 
 ---
 ##/add/all
