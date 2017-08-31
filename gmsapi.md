@@ -65,112 +65,139 @@ Returns the guid for the application name supplied.
 ```
 ### Response
 
+* Status: 200
+
 Returns the guid for the application name supplied.
 
+---
+
+## POST /add/all
+
+Calls the update/all method
+
+### Response
+
+* Status: 200
 
 ---
-##/add/all
-> Calls the update/all method
->###POST
->>####Request
-    https://senseHostname:gmsPort/masterlib/add/all
->>####Headers
-    null
->>####Body
-    null
->>####Response
+
+## POST /update
+
+Updates metrics in a specific app referenced by id or name, or can be used to update metrics in all apps.
+
+* Content-Type: "application/json"
+
+### Body
+
+```
+{
+   "mode" : ["SINGLE"] , ["ALL"],
+   "appId" : *guid of application*,
+   "appName": *name of application*
+}
+```
+*Use appId or appName, not both*
+
+### Response
+
+* Status: 200
 
 ---
-##/update/all
-> Updates applications with the ManagedMasterItems custom property applied with the master library dimensions and measures corresponding to applied values.
->###POST
->>####Request
-    https://senseHostname:gmsPort/masterlib/update/all
->>####Headers
-    null
->>####Body
-    null
->>####Response
+
+## POST /update/all
+
+Updates applications with the ManagedMasterItems custom property applied with the master library dimensions and measures corresponding to applied values.
+
+### Response
+
+* Status: 200
 
 ---
-##/delete/fromapp
-> Deletes all of the master library items applied by GMS for the supplied application name.
->###POST
->>####Request
-    https://senseHostname:gmsPort/masterlib/delete/fromapp
->>####Headers
-    Content-Type: application/json
->>####Body
-    {
-        "appname":"Operations Monitor"
-    }
->>####Response
+
+## POST /delete/fromapp
+
+Deletes all of the master library items applied by GMS for the supplied application name.
+
+* Content-Type: application/json
+
+### Body
+{
+    "appname":"Operations Monitor"
+}
+
+### Response
+
+* Status: 200
 
 ---
-##/reload
-> Triggers a refresh of the data contained in the Metrics Library Qlik application that stores dimension and measure metadata for use with the GMS.
->###POST
->>####Request
-    https://senseHostname:gmsPort/masterlib/reload
->>####Headers
-    null
->>####Body
-    null
->>####Response
+
+## POST /reload
+
+Triggers a refresh of the data contained in the Metrics Library Qlik application that stores dimension and measure metadata for use with the GMS.
+
+### Response
+
+* Status: 200
 
 ---
-##/version
-> Returns the Governed Metrics Service version.
->###GET
->>####Request
-    https://senseHostname:gmsPort/masterlib/version
->>####Response
->> The example below shows version of Governed Metrics Service.
->>####
-    "1.0.0"
+
+## GET /version
+
+Returns the Governed Metrics Service version.
+
+### Response
+
+Returns the Governed Metrics Service version.
 
 ---
-##/getAllMDI
-> An endpoint used by the Qlik Sense REST Connector to populate master library items from an app into the Metrics Library application.
->###GET
->>####Request
-    https://senseHostname:gmsPort/masterlib/getAllMDI
->>####Response
->> The response is the definitions of dimensions and measures from apps with the MasterLibrarySource custom property applied.
+
+## GET /getAllMDI
+
+An endpoint used by the Qlik Sense REST Connector to populate master library items from an app into the Metrics Library application.
+
+### Response
+
+The response is the definitions of dimensions and measures from apps with the MasterLibrarySource custom property applied.
 
 ---
-##/notifyme
-> Receives messages from the QRS api telling the Governed Metrics Service to process ownership changes on master library items applied by the service.
->###GET
->>####Request
-    https://senseHostname:gmsPort/masterlib/notifyme
->>####Response
->> An array of objects matching the notification criteria set by the Governed Metrics Service prompting a call to the endpoint.
+
+## GET /notifyme
+
+Receives messages from the QRS api telling the Governed Metrics Service to process ownership changes on master library items applied by the service.
+
+### Response
+
+An array of objects matching the notification criteria set by the Governed Metrics Service prompting a call to the endpoint.
 
 ---
-##/deletenotifyme
-> Receives messages from the QRS api telling the Governed Metrics Service that delete operations in the repository have completed for the entities listed in body.
->###POST
->>####Request
-    https://senseHostname:gmsPort/masterlib/deletenotifyme
->>####Response
->> An array of objects matching the notification criteria set by the Governed Metrics Service.
+
+## POST /deletenotifyme
+
+Receives messages from the QRS api telling the Governed Metrics Service that delete operations in the repository have completed for the entities listed in body.
+
+### Response
+
+An array of objects matching the notification criteria set by the Governed Metrics Service.
 
 ---
-##/getapplist
-> Retrieves a list of apps to populate a drop down box in the test page.  Used for finding master library item ids to incorporate into GMS.
->###GET
->>####Request
-    https://senseHostname:gmsPort/masterlib/getapplist
->>####Response
->> JSON object with the id and name of each app in the Qlik Sense site GMS is installed.
+
+## GET /getapplist
+
+Retrieves a list of apps to populate a drop down box in the test page.  Used for finding master library item ids to incorporate into GMS.
+
+### Response
+
+JSON object with the id and name of each app in the Qlik Sense site GMS is installed.
 
 ---
-##/getappobjects/:id
-> Retrieves a list of dimensions and measures from the app selected in the drop down list of apps on the GMS test page.
->>####Request
-    https://senseHostname:gmsPort/masterlib/getappobjects/appGuid
->>####Parameter
+## GET /getappobjects/:id
+
+Retrieves a list of dimensions and measures from the app selected in the drop down list of apps on the GMS test page.
+
+### Parameter
+
     id = the app guid representing the app in Qlik Sense repository.
->>####Response
->> JSON object with the ID, UID, description, type, and gms tag (where applied) for each dimension or measure.
+
+### Response
+
+JSON object with the ID, UID, description, type, and gms tag (where applied) for each dimension or measure.
