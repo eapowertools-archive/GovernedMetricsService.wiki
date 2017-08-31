@@ -121,9 +121,12 @@ Deletes all of the master library items applied by GMS for the supplied applicat
 * Content-Type: application/json
 
 ### Body
+
+```
 {
     "appname":"Operations Monitor"
 }
+```
 
 ### Response
 
