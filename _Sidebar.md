@@ -5,9 +5,11 @@
 * Configuration
     * [The GMA (Governed Metrics Application)](./app)
     * [QMC Configuration](./qmc)
+    * [Multiple GMA Configuration](./config-multi-gma)
 * User Guide
     * [Testing the GMS](./interface)
     * [GMS Example](./validation)
+    * [Multiple GMA Files](./use-multi-gma)
 * [API](./gmsapi)
 * Troubleshooting
     * [General Troubleshooting](./troubleshoot)
