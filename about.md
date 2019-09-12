@@ -1,4 +1,4 @@
-![Powertools logo](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/PowerToolsLogoNew.png)
+![Powertools logo](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/PowerToolsLogoNew.png)
 
 Copyright 2016, EA Powertools
 

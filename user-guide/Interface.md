@@ -3,7 +3,7 @@
 GMS provide two methods for testing the service:
 
 1. A test page to confirm the GMS is active.  It is accessible via the browser at [https://localhost:8590/masterlib/testpage](https://localhost:8590/masterlib/testpage) where localhost is the hostname for your Qlik Sense server.
-![WebInterface](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/test/testpage1.png)
+![WebInterface](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/test/testpage1.png)
 <br><br>
 
 2. Using Postman, it is possible to contact the GMS.  Learn more about Postman here: **[Postman](https://www.getpostman.com/)**.
@@ -24,10 +24,10 @@ It is accessible via the browser at [https://localhost:8590/masterlib/testpage](
 A new feature in GMS 2.0 is the ability in the test page to find the ids of master library dimensions and measures that may not be part of GMS, but make sense to be integrated.
 
 Flipping the Master Library Search toggle presents an interface to select an app and view the master library item object Ids.
-![Search](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/test/testpage2.png)
+![Search](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/test/testpage2.png)
 
 Once viewing an apps master library items, it's possible to export them to a csv to copy and paste them to the data source where GMS pulls from and add them across multiple apps.
-![export](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/test/testpage3.png)
+![export](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/test/testpage3.png)
 
 
 

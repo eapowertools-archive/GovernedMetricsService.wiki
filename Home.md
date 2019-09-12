@@ -12,7 +12,7 @@ GMS loads externally defined metrics and applies them to one or more designated 
 
 GMS is a REST api + node.js-based module using the Qlik EA Powertools Service Dispatcher framework.
 
-[comment]: <> (![EA Power Tools](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/PowerToolsLogoNew.png "EA Power Tools") 
+[comment]: <> (![EA Power Tools](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/PowerToolsLogoNew.png "EA Power Tools") 
 
 <div style="overflow-x:auto;">
 <table style="border: none;">

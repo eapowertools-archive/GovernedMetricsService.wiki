@@ -30,12 +30,12 @@ To import the GMA app to a Qlik Sense server:
 <br><br>
 2. Click on the Apps menu item on the left side of the screen.
 <br>
-![2](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/app/import1.png)
+![2](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/app/import1.png)
 <br><br>
 
 3. Click the import button at the bottom of the screen.
 <br>
-![3](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/app/import2.png)
+![3](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/app/import2.png)
 <br><br>
 
 4. Click the Choose File button and navigate to the gma folder inside the folder Governed Metrics Service is installed. Default path:
@@ -44,12 +44,12 @@ To import the GMA app to a Qlik Sense server:
   ```    
   
 <br>
-![4](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/app/import3.png)
+![4](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/app/import3.png)
 <br><br>
 
 5. Select the Governed Metrics App.qvf file and click the Import Button.
 <br>
-![5](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/app/import4.png)
+![5](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/app/import4.png)
 <br><br>
 
 <a name="loadingdata"></a>
@@ -66,12 +66,12 @@ After importing the GMA application, it may be necessary to update the lib refer
 <br>
 
 2. Open the Governed Metrics Application and proceed to the data load editor.    
-![gma1](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/app/gma1.png)
-![gma2](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/app/gma2.png)
+![gma1](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/app/gma1.png)
+![gma2](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/app/gma2.png)
 <br>
 
 3. Click on the Metrics Library section of the load script.    
-![gma3](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/app/gma3.png)
+![gma3](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/app/gma3.png)
 <br>
 
 4. Review the MetricsLibrary table load in the script.  Observe the entry for the data source location.    
@@ -192,38 +192,38 @@ To access the MDI REST endpoint, use the Qlik REST Connector and follow the dire
 ### Creating the MDI REST Connection in the Data Load Editor
 
 1. Click on New Connection and choose Qlik REST Connector.
-![1](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/mdi/1.png)
+![1](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/mdi/1.png)
 <br><br>
 
 2. Enter the URL for the MDI endpoint.  The endpoint url is https://%senseServerName%:%gmsPort%/masterlib/getallMDI.
-![2](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/mdi/3.png)
+![2](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/mdi/3.png)
 <br><br>
 
 3. For Data options make sure the auto detect checkbox is checked and the key generation strategy is sequential.
-![3](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/mdi/4.png)
+![3](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/mdi/4.png)
 <br><br>
 
 4. In the authentication section, set windows authentication to **No** and leave the userid and password fields blank.
-![4](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/mdi/5.png)
+![4](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/mdi/5.png)
 <br><br>
 
 5. Authentication to the REST api uses the certificates GMS is set up to use during installation.  In the Use certificate dropdown, choose installed to use a certificate installed on the windows server through certificate management, or choose From file to enter the paths for the certificate and private key files for authentication.
-![5](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/mdi/6.png)
+![5](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/mdi/6.png)
 <br><br>
 
 6. In the Pagination section, set the Pagination type to None.
-![6](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/mdi/7.png)
+![6](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/mdi/7.png)
 <br><br>
 
 7. For the getAllMDI path, there is no need for query parameters.
-![7](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/mdi/8.png)
+![7](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/mdi/8.png)
 <br><br>
 
 8. Provide a name for the connection, test the connection and click Save.
-![8](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/mdi/9.png)
+![8](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/mdi/9.png)
 <br><br>
 
 9. Open the data preview window.  Click the checkbox next to root.  This will show the data fields in the preview window.
-![9](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/mdi/10.png)
+![9](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/mdi/10.png)
 
 10. Click the Insert script button to add the load script to the data load editor.

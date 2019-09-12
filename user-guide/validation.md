@@ -7,11 +7,11 @@ The Governed Metrics Service installs with a sample data source that can be used
 3. Ensure a task has been created for the Governed Metrics Application [here](/user-guide/qmc.md#task) if you have not done so.
 9. Run the task and ensure the GMA application has reloaded.
 10. Open the Executive Dashboard application in the Hub and verify the KPI Dashboard sheet is all "Incomplete Visualations". This is basically a sheet of objects tied into governed metrics that have to be pushed out from the Governed Metrics Service.
-![Add Data](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/test/GMS_IncompleteViz.png)
+![Add Data](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/test/GMS_IncompleteViz.png)
 11. In a new tab, navigate to the GMS test page: https://localhost:8590/masterlib/testpage
 12. Test the connection. If successful hit the "Reload Metrics Library and Update Apps" button.
-![Add Data](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/test/GMS_ReloadandUpdate.png)
+![Add Data](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/test/GMS_ReloadandUpdate.png)
 13. It may take a few seconds to run, but after confirmation navigate back over to the Executive Dashboard > KPI Dashboard sheet. Refresh the page and you should see all objects now rendered utilizing governed metrics that were updated into the master items list by the GMS.
-![Add Data](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/test/GMS_FinalResult.png)
+![Add Data](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/test/GMS_FinalResult.png)
 
 ***Please note that it may take up to 15 seconds for new items to show up in an app.

@@ -15,16 +15,16 @@ After creating the Metrics Library application, open the QMC to complete the Gov
 The reload task refreshes the Metrics Library application with the latest version of metrics stored in data sources.
 
   1. Navigate to the Metrics Library app in QMC and click "More actions"    
-  ![AppList](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/reload/applist.png)
+  ![AppList](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/reload/applist.png)
 <br><br>
 
   2. Select the "Create new reload task option"    
-  ![ReloadButton](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/reload/reloadtaskbutton.png)
+  ![ReloadButton](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/reload/reloadtaskbutton.png)
 <br><br>
 
   3. Name the task with the value entered during the installation of the Governed Metrics Service i.e. "Reload Governed Metrics Application":    
-  ![Task Creation Dialog](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/reload/reload2.png)
-  ![5](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/install/5a.png)    
+  ![Task Creation Dialog](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/reload/reload2.png)
+  ![5](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/install/5a.png)    
 <br><br>
 
   4. Save the task and return to the QMC main page.
@@ -42,7 +42,7 @@ To create the gms tag:
   3. Enter ***gms*** into the Name field.
   4. Click Apply.
 
-![tag](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/tag/tag.png)
+![tag](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/tag/tag.png)
 
 <a name="managedmasteritems"></a>
 ## Add and Configure the ManagedMasterItems Custom Property
@@ -66,7 +66,7 @@ To create the ManagedMasterItems custom property:
   3. Select the "Apps" resource checkbox.
   4. Add values to the custom property that match values in the MetricsSubject field and click apply.
 
-![customprop](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/customprop/customprop.png)
+![customprop](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/customprop/customprop.png)
 
 ## Apply the ManagedMasterItems custom property values to apps
 
@@ -79,15 +79,15 @@ __Do not apply ManagedMasterItems custom property values to the Metrics Library 
 To add a custom property value to an app:
 
 1. Go back to the Apps section of the QMC and double click on an App reference in the list.  
-![AppList](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/reload/applist.png)
+![AppList](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/reload/applist.png)
 <br><br>
 
 2. When the app screen appears, activate the Custom properties section by clicking on the term located on the right side of the screen.    
-![AppList](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/app/applyprop1.png)
+![AppList](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/app/applyprop1.png)
 <br><br>
 
 3. Click on the dialog box next to ManagedMasterItems (or the custom property created for GMS) and type or select the custom property values to apply to the app.    
-![AppList](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/app/applyprop2.png)
+![AppList](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/app/applyprop2.png)
 
 <a name="masterlibrarysource"></a>
 ## Add and Configure the MasterLibrarySource Custom Property
@@ -103,8 +103,8 @@ To create the MasterLibrarySource custom property:
   3. Select the "Apps" resource checkbox.
   4. Add values to the custom property that will represent the MetricSubject field in the Metrics Library app and click apply.
 
-![customprop](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/customprop/masterlibsrc1.png)
-![customprop](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/customprop/masterlibsrc2.png)
+![customprop](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/customprop/masterlibsrc1.png)
+![customprop](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/customprop/masterlibsrc2.png)
 
 ## Apply the MasterLibrarySource custom property values to apps
 
@@ -116,13 +116,13 @@ __Do not apply ManagedMasterItems custom property values to the Metrics Library 
 To add a custom property value to an app:
 
 1. Go back to the Apps section of the QMC and double click on an App reference in the list.  
-![mlsource](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/reload/applist.png)
+![mlsource](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/reload/applist.png)
 <br><br>
 
 2. When the app screen appears, activate the Custom properties section by clicking on the term located on the right side of the screen.    
 <br>
 3. Click on the dialog box next to MasterLibrarySource and type or select the custom property value to apply to the app.    
-![mlsource](https://s3.amazonaws.com/eapowertools/governedmetricsservice/img/customprop/masterlibsrc3.png)
+![mlsource](https://github.com/eapowertools/GovernedMetricsService/wiki/imgs/customprop/masterlibsrc3.png)
 
 
 <h3>Next up: Testing the Governed Metrics Service</h3>
